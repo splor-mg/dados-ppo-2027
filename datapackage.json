@@ -2727,32 +2727,32 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "string",
+            "type": "boolean",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
-          },
-          {
-            "name": "programa_justificativa_exclusao",
-            "type": "string",
-            "title": "Justificativa de Exclusão do Programa",
-            "description": ".\n"
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "programa_novo",
-            "type": "string",
+            "type": "boolean",
             "title": "Programa Novo",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
-            "name": "programa_justificativa_inclusao",
+            "name": "programa_justificativa_inclusao_exclusao",
             "type": "string",
-            "title": "Justificativa de Inclusão do Programa",
+            "title": "Justificativa de Inclusão ou Exclusão do Programa",
             "description": ".\n"
           },
           {
@@ -2768,12 +2768,6 @@
             ]
           },
           {
-            "name": "acao_justificativa_exclusao",
-            "type": "string",
-            "title": "Justificativa de Exclusão da Ação",
-            "description": ".\n"
-          },
-          {
             "name": "acao_novo",
             "type": "boolean",
             "title": "Nova Ação",
@@ -2786,9 +2780,9 @@
             ]
           },
           {
-            "name": "acao_justificativa_inclusao",
+            "name": "acao_justificativa_inclusao_exclusao",
             "type": "string",
-            "title": "Justificativa de Inclusão da Ação",
+            "title": "Justificativa de Inclusão ou Exclusão da Ação",
             "description": ".\n"
           },
           {
@@ -3036,50 +3030,56 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "string",
+            "type": "boolean",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "programa_novo",
-            "type": "string",
+            "type": "boolean",
             "title": "Programa Novo",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "indicador_exclusao",
-            "type": "string",
+            "type": "boolean",
             "title": "Exclusão Lógica do Indicador",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
-          },
-          {
-            "name": "indicador_justificativa_exclusao",
-            "type": "string",
-            "title": "Justificativa de Exclusão do Indicador",
-            "description": ".\n"
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "indicador_novo",
-            "type": "string",
+            "type": "boolean",
             "title": "Indicador Novo?",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
-            "name": "indicador_justificativa_inclusao",
+            "name": "indicador_justificativa_inclusao_exclusao",
             "type": "string",
-            "title": "Justificativa de Inclusão do Indicador",
+            "title": "Justificativa de Inclusão ou Exclusão do Indicador",
             "description": ".\n"
           },
           {
@@ -3126,12 +3126,15 @@
           },
           {
             "name": "indice_referencia_apuracao",
-            "type": "string",
+            "type": "boolean",
             "title": "Em apuração? (Índice de Referência)",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "indice_referencia_apuracao_justificativa",
@@ -3521,32 +3524,32 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "string",
+            "type": "boolean",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
-          },
-          {
-            "name": "programa_justificativa_exclusao",
-            "type": "string",
-            "title": "Justificativa de Exclusão do Programa",
-            "description": ".\n"
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "programa_novo",
-            "type": "string",
+            "type": "boolean",
             "title": "Programa Novo",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
-            "name": "programa_justificativa_inclusao",
+            "name": "programa_justificativa_inclusao_exclusao",
             "type": "string",
-            "title": "Justificativa de Inclusão do Programa",
+            "title": "Justificativa de Inclusão ou Exclusão do Programa",
             "description": ".\n"
           },
           {
@@ -3797,33 +3800,45 @@
             }
           },
           {
-            "name": "programa_exclusao",
+            "name": "setor",
             "type": "string",
-            "title": "Exclusão Lógica do Programa",
-            "description": ".\n",
+            "title": "Programa - Setor",
+            "description": "Indica se o programa é unissetorial (todas as ações são da UO responsável pelo programa) ou multissetorial (tem ação de outra UO).\n",
             "constraints": {
-              "maxLength": 10
+              "enum": [
+                "UNISSETORIAL",
+                "MULTISSETORIAL"
+              ]
             }
           },
           {
-            "name": "programa_justificativa_exclusao",
-            "type": "string",
-            "title": "Justificativa de Exclusão do Programa",
-            "description": ".\n"
+            "name": "programa_exclusao",
+            "type": "boolean",
+            "title": "Exclusão Lógica do Programa",
+            "description": ".\n",
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
             "name": "programa_novo",
-            "type": "string",
+            "type": "boolean",
             "title": "Programa Novo",
             "description": ".\n",
-            "constraints": {
-              "maxLength": 10
-            }
+            "trueValues": [
+              "S"
+            ],
+            "falseValues": [
+              "N"
+            ]
           },
           {
-            "name": "programa_justificativa_inclusao",
+            "name": "programa_justificativa_inclusao_exclusao",
             "type": "string",
-            "title": "Justificativa de Inclusão do Programa",
+            "title": "Justificativa de Inclusão ou Exclusão do Programa",
             "description": ".\n"
           },
           {
@@ -3989,5 +4004,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-19T12:32:26"
+  "updated_at": "2026-11-23T14:07:18"
 }
