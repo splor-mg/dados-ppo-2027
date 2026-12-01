@@ -386,9 +386,6 @@
             "constraints": {
               "required": true,
               "pattern": "^(0|[1-9]\\d{9,12}|[1-9]\\.[1-9]\\.[1-9]\\.[1-9]\\.\\d{2}\\.\\d\\.[1-9]\\.\\d{2}\\.\\d{3})$"
-            },
-            "replace": {
-              "[.]": ""
             }
           },
           {
@@ -1078,7 +1075,12 @@
           },
           {
             "name": "asps",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
+            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           }
         ]
       }
@@ -2072,11 +2074,21 @@
           },
           {
             "name": "asps",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
+            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "ibs_principal",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "IBS - Principal",
+            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre Bens e Serviços (IBS), instituído pela EC 132/2023 (Reforma Tributária) e regulamentado pela LC 214/2025.\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa (natureza de receita 11165001).\nAplica-se a partir do exercício de 2026.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "ibs_mjm",
@@ -2092,11 +2104,21 @@
           },
           {
             "name": "ibs",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "Imposto sobre Bens e Serviços (IBS)",
+            "description": "Indica se a receita corresponde à arrecadação do Imposto sobre Bens e Serviços (IBS), instituído pela EC 132/2023 (Reforma Tributária) e regulamentado pela LC 214/2025.\nConsidera a arrecadação bruta, que inclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa (naturezas de receita 11165001 a 11165004).\nAplica-se a partir do exercício de 2026.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "icms_principal",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "ICMS - Principal",
+            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), incluindo a parcela destinada ao Fundo de Erradicação da Miséria (FEM).\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "icms_mjm",
@@ -2112,11 +2134,21 @@
           },
           {
             "name": "icms",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "ICMS - Bruto",
+            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS).\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa, além da parcela destinada ao Fundo de Erradicação da Miséria (FEM).\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "ipva_principal",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "IPVA - Principal",
+            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre a Propriedade de Veículos Automotores (IPVA).\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "ipva_mjm",
@@ -2132,11 +2164,21 @@
           },
           {
             "name": "ipva",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "IPVA - Bruto",
+            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto sobre a Propriedade de Veículos Automotores (IPVA).\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "irrf_principal",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "IRRF - Principal",
+            "description": "Indica se a receita corresponde à arrecadação principal do Imposto de Renda Retido na Fonte (IRRF) pertencente ao Estado.\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera a mudança na codificação das naturezas de receita ocorrida em 2018.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "irrf_mjm",
@@ -2152,11 +2194,21 @@
           },
           {
             "name": "irrf",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "IRRF - Bruto",
+            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto de Renda Retido na Fonte (IRRF) pertencente ao Estado.\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nA identificação considera a mudança na codificação das naturezas de receita ocorrida em 2018. Até 2017, apenas a arrecadação principal é identificada.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "itcd_principal",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "ITCD - Principal",
+            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD).\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023. Em 2007, inclui também a natureza usada para registrar a cota-parte do FUNDEB.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "itcd_mjm",
@@ -2172,7 +2224,12 @@
           },
           {
             "name": "itcd",
-            "type": "boolean"
+            "type": "boolean",
+            "title": "ITCD - Bruto",
+            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD).\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023. Em 2007, inclui também as naturezas usadas para registrar a cota-parte do FUNDEB, que passou a incluir o ITCD na base de cálculo.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
+            "constraints": {
+              "required": true
+            }
           },
           {
             "name": "fpe_principal",
@@ -4004,5 +4061,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-23T14:07:18"
+  "updated_at": "2026-12-01T17:29:39"
 }
