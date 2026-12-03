@@ -73,10 +73,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -122,10 +121,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -170,10 +168,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -218,10 +215,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -284,10 +280,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -350,10 +345,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -420,10 +414,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -678,28 +671,21 @@
           },
           {
             "name": "vlr_recebido",
-            "type": "number",
+            "type": "string",
             "title": "Valor Distribuído (R$)",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "vlr_detalhado",
-            "type": "number",
+            "type": "string",
             "title": "Valor Detalhado (R$)",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -1059,19 +1045,15 @@
           },
           {
             "name": "vlr_loa_desp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Proposto Ano",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           },
           {
             "name": "asps",
@@ -1355,19 +1337,15 @@
           },
           {
             "name": "vlr_loa_desp",
-            "type": "number",
+            "type": "string",
             "title": "Valor Proposto Ano",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -1495,19 +1473,15 @@
           },
           {
             "name": "vlr_limite",
-            "type": "number",
+            "type": "string",
             "title": "Valor Limite Ano de Referência (R$)",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -1737,13 +1711,9 @@
           },
           {
             "name": "obra_num",
-            "type": "integer",
+            "type": "string",
             "title": "Obra - Número",
-            "description": ".\n",
-            "constraints": {
-              "unique": true,
-              "minimum": 1
-            }
+            "description": ".\n"
           },
           {
             "name": "obra_desc",
@@ -1756,7 +1726,7 @@
           },
           {
             "name": "obra_siad",
-            "type": "boolean",
+            "type": "string",
             "title": "Obra no SIAD?",
             "description": ".\n",
             "trueValues": [
@@ -1786,16 +1756,13 @@
           },
           {
             "name": "obra_quantidade",
-            "type": "integer",
+            "type": "string",
             "title": "Obra - Quantidade",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 1
-            }
+            "description": ".\n"
           },
           {
             "name": "unidade_medida_alterar",
-            "type": "boolean",
+            "type": "string",
             "title": "Alterar Unidade de Medida da Obra?",
             "description": ".\n",
             "trueValues": [
@@ -1834,28 +1801,21 @@
           },
           {
             "name": "vlr_tesouro",
-            "type": "number",
+            "type": "string",
             "title": "Valor Tesouro Ano de Referência (R$)",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "vlr_outros",
-            "type": "number",
+            "type": "string",
             "title": "Valor Outros Ano de Referência (R$)",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -1928,19 +1888,15 @@
           },
           {
             "name": "pessoal_quantidade",
-            "type": "integer",
+            "type": "string",
             "title": "Pessoal - Quantidade",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 1
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -2055,22 +2011,21 @@
           },
           {
             "name": "vlr_ldo_rec",
-            "type": "number",
+            "type": "string",
             "title": "Valor LDO Receita",
             "description": ".\n"
           },
           {
             "name": "vlr_loa_rec",
-            "type": "number",
+            "type": "string",
             "title": "Valor LOA Receita",
             "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           },
           {
             "name": "asps",
@@ -2314,19 +2269,15 @@
           },
           {
             "name": "vlr_loa_rec_invest",
-            "type": "number",
+            "type": "string",
             "title": "Valor LOA Receita - Investimento",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -2498,19 +2449,15 @@
           },
           {
             "name": "vlr_repasse",
-            "type": "number",
+            "type": "string",
             "title": "Valor Repassado",
-            "description": ".\n",
-            "constraints": {
-              "minimum": 0
-            }
+            "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -2784,7 +2731,7 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
             "trueValues": [
@@ -2796,7 +2743,7 @@
           },
           {
             "name": "programa_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Programa Novo",
             "description": ".\n",
             "trueValues": [
@@ -2814,7 +2761,7 @@
           },
           {
             "name": "acao_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica da Ação",
             "description": ".\n",
             "trueValues": [
@@ -2826,7 +2773,7 @@
           },
           {
             "name": "acao_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Nova Ação",
             "description": ".\n",
             "trueValues": [
@@ -2913,58 +2860,57 @@
           },
           {
             "name": "vlr_meta_fisica_ano0",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_fisica_ano1",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência + 1",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_fisica_ano2",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência + 2",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_fisica_ano3",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência + 3",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano0",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano1",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 1",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano2",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 2",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano3",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 3",
             "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -3087,7 +3033,7 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
             "trueValues": [
@@ -3099,7 +3045,7 @@
           },
           {
             "name": "programa_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Programa Novo",
             "description": ".\n",
             "trueValues": [
@@ -3111,7 +3057,7 @@
           },
           {
             "name": "indicador_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica do Indicador",
             "description": ".\n",
             "trueValues": [
@@ -3123,7 +3069,7 @@
           },
           {
             "name": "indicador_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Indicador Novo?",
             "description": ".\n",
             "trueValues": [
@@ -3177,13 +3123,13 @@
           },
           {
             "name": "indice_referencia",
-            "type": "number",
+            "type": "string",
             "title": "Índice de Referência",
             "description": ".\n"
           },
           {
             "name": "indice_referencia_apuracao",
-            "type": "boolean",
+            "type": "string",
             "title": "Em apuração? (Índice de Referência)",
             "description": ".\n",
             "trueValues": [
@@ -3201,20 +3147,19 @@
           },
           {
             "name": "indice_referencia_data_apuracao",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Apuração",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           },
           {
             "name": "previsao_ano0",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Ano de Referência",
             "description": ".\n"
           },
           {
             "name": "apuracao_ano0",
-            "type": "boolean",
+            "type": "string",
             "title": "Em apuração? (Ano de Referência)",
             "description": ".\n",
             "trueValues": [
@@ -3232,13 +3177,13 @@
           },
           {
             "name": "previsao_ano1",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Ano de Referência + 1",
             "description": ".\n"
           },
           {
             "name": "apuracao_ano1",
-            "type": "boolean",
+            "type": "string",
             "title": "Em apuração? (Ano de Referência + 1)",
             "description": ".\n",
             "trueValues": [
@@ -3256,13 +3201,13 @@
           },
           {
             "name": "previsao_ano2",
-            "type": "number",
+            "type": "string",
             "title": "Previsão para Ano de Referência + 2",
             "description": ".\n"
           },
           {
             "name": "apuracao_ano2",
-            "type": "boolean",
+            "type": "string",
             "title": "Em apuração? (Ano de Referência + 2)",
             "description": ".\n",
             "trueValues": [
@@ -3280,13 +3225,13 @@
           },
           {
             "name": "previsao_ano3",
-            "type": "number",
+            "type": "string",
             "title": "Previsão para Ano de Referência + 3",
             "description": ".\n"
           },
           {
             "name": "apuracao_ano3",
-            "type": "boolean",
+            "type": "string",
             "title": "Em apuração? (Ano de Referência + 3)",
             "description": ".\n",
             "trueValues": [
@@ -3304,10 +3249,9 @@
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -3581,7 +3525,7 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
             "trueValues": [
@@ -3593,7 +3537,7 @@
           },
           {
             "name": "programa_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Programa Novo",
             "description": ".\n",
             "trueValues": [
@@ -3611,7 +3555,7 @@
           },
           {
             "name": "acao_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica da Ação",
             "description": ".\n",
             "trueValues": [
@@ -3623,7 +3567,7 @@
           },
           {
             "name": "acao_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Nova Ação",
             "description": ".\n",
             "trueValues": [
@@ -3662,58 +3606,57 @@
           },
           {
             "name": "vlr_meta_fisica_ano0",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_fisica_ano1",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência + 1",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_fisica_ano2",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência + 2",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_fisica_ano3",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Física Ano de Referência + 3",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano0",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano1",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 1",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano2",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 2",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano3",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 3",
             "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -3870,7 +3813,7 @@
           },
           {
             "name": "programa_exclusao",
-            "type": "boolean",
+            "type": "string",
             "title": "Exclusão Lógica do Programa",
             "description": ".\n",
             "trueValues": [
@@ -3882,7 +3825,7 @@
           },
           {
             "name": "programa_novo",
-            "type": "boolean",
+            "type": "string",
             "title": "Programa Novo",
             "description": ".\n",
             "trueValues": [
@@ -3993,34 +3936,33 @@
           },
           {
             "name": "vlr_meta_orcamentaria_ano0",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano1",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 1",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano2",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 2",
             "description": ".\n"
           },
           {
             "name": "vlr_meta_orcamentaria_ano3",
-            "type": "number",
+            "type": "string",
             "title": "Previsão Orçamentária Ano de Referência + 3",
             "description": ".\n"
           },
           {
             "name": "data_cadastro",
-            "type": "datetime",
+            "type": "string",
             "title": "Data de Cadastro",
-            "description": ".\n",
-            "format": "%Y-%m-%d %H:%M:%S"
+            "description": ".\n"
           }
         ]
       }
@@ -4061,5 +4003,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-01T17:29:39"
+  "updated_at": "2026-12-03T14:00:34"
 }
