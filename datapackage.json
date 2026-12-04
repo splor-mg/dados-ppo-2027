@@ -1421,6 +1421,24 @@
             }
           },
           {
+            "name": "categoria_cod",
+            "type": "string",
+            "title": "Categoria Econômica - Código",
+            "description": "Código da categoria econômica.\n",
+            "constraints": {
+              "pattern": "^(1|2|3|4|7|9)$"
+            }
+          },
+          {
+            "name": "categoria_desc",
+            "type": "string",
+            "title": "Categoria Econômica Despesa - Desc",
+            "description": "Descrição da categoria econômica da despesa.\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
             "name": "grupo_cod",
             "type": "string",
             "title": "Grupo Despesa - Código",
@@ -2355,9 +2373,9 @@
             "name": "uo_financiadora_cod",
             "type": "string",
             "title": "Unidade Orçamentária Financiadora - Código",
-            "description": ".\n",
+            "description": "Código de unidade orçamentária que financia despesas de outro orgão por meio do repasse da receita arrecadada.\n",
             "constraints": {
-              "pattern": "^[1-9]\\d{3}$"
+              "pattern": "^(0|[1-9]\\d{3})$"
             }
           },
           {
@@ -2373,7 +2391,7 @@
             "name": "uo_financiadora_nome",
             "type": "string",
             "title": "Unidade Orçamentária Financiadora - Nome",
-            "description": ".\n",
+            "description": "Nome da unidade orçamentária que financia despesas de outro órgão por meio do repasse da receita arrecadada.\n",
             "constraints": {
               "maxLength": 500
             }
@@ -2401,6 +2419,24 @@
             "type": "string",
             "title": "Unidade Orçamentária Beneficiada - Nome",
             "description": ".\n",
+            "constraints": {
+              "maxLength": 500
+            }
+          },
+          {
+            "name": "categoria_cod",
+            "type": "string",
+            "title": "Categoria Econômica - Código",
+            "description": "Código da categoria econômica.\n",
+            "constraints": {
+              "pattern": "^(1|2|3|4|7|9)$"
+            }
+          },
+          {
+            "name": "categoria_desc",
+            "type": "string",
+            "title": "Categoria Econômica Despesa - Desc",
+            "description": "Descrição da categoria econômica da despesa.\n",
             "constraints": {
               "maxLength": 500
             }
@@ -4061,5 +4097,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-03T20:34:31"
+  "updated_at": "2026-12-04T16:07:06"
 }
