@@ -677,7 +677,7 @@
             }
           },
           {
-            "name": "vlr_recebido",
+            "name": "vl_recebido",
             "type": "number",
             "title": "Valor Distribuído (R$)",
             "description": ".\n",
@@ -686,7 +686,7 @@
             }
           },
           {
-            "name": "vlr_detalhado",
+            "name": "vl_detalhado",
             "type": "number",
             "title": "Valor Detalhado (R$)",
             "description": ".\n",
@@ -1054,7 +1054,7 @@
             }
           },
           {
-            "name": "vlr_loa_desp",
+            "name": "vl_loa_desp",
             "type": "number",
             "title": "Valor Proposto Ano",
             "description": ".\n",
@@ -1341,7 +1341,7 @@
             }
           },
           {
-            "name": "vlr_loa_desp",
+            "name": "vl_loa_desp",
             "type": "number",
             "title": "Valor Proposto Ano",
             "description": ".\n",
@@ -1499,7 +1499,7 @@
             }
           },
           {
-            "name": "vlr_limite",
+            "name": "vl_limite",
             "type": "number",
             "title": "Valor Limite Ano de Referência (R$)",
             "description": ".\n",
@@ -1742,12 +1742,11 @@
           },
           {
             "name": "obra_num",
-            "type": "integer",
-            "title": "Obra - Número",
-            "description": ".\n",
+            "type": "string",
+            "title": "Número Obra",
+            "description": "Número da obra associada ao contrato/convênio de obra.\n",
             "constraints": {
-              "unique": true,
-              "minimum": 1
+              "pattern": "^(0|[1-9]\\d{0,6})$"
             }
           },
           {
@@ -1838,7 +1837,7 @@
             }
           },
           {
-            "name": "vlr_tesouro",
+            "name": "vl_tesouro",
             "type": "number",
             "title": "Valor Tesouro Ano de Referência (R$)",
             "description": ".\n",
@@ -1847,7 +1846,7 @@
             }
           },
           {
-            "name": "vlr_outros",
+            "name": "vl_outros",
             "type": "number",
             "title": "Valor Outros Ano de Referência (R$)",
             "description": ".\n",
@@ -2055,13 +2054,13 @@
             "description": ".\n"
           },
           {
-            "name": "vlr_ldo_rec",
+            "name": "vl_ldo_rec",
             "type": "number",
             "title": "Valor LDO Receita",
             "description": ".\n"
           },
           {
-            "name": "vlr_loa_rec",
+            "name": "vl_loa_rec",
             "type": "number",
             "title": "Valor LOA Receita",
             "description": ".\n"
@@ -2143,7 +2142,7 @@
             }
           },
           {
-            "name": "vlr_loa_rec_invest",
+            "name": "vl_loa_rec_invest",
             "type": "number",
             "title": "Valor LOA Receita - Investimento",
             "description": ".\n",
@@ -2345,7 +2344,7 @@
             }
           },
           {
-            "name": "vlr_repasse",
+            "name": "vl_repasse",
             "type": "number",
             "title": "Valor Repassado",
             "description": ".\n",
@@ -2760,49 +2759,49 @@
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano0",
+            "name": "vl_meta_fisica_ano0",
             "type": "number",
             "title": "Previsão Física Ano de Referência",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano1",
+            "name": "vl_meta_fisica_ano1",
             "type": "number",
             "title": "Previsão Física Ano de Referência + 1",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano2",
+            "name": "vl_meta_fisica_ano2",
             "type": "number",
             "title": "Previsão Física Ano de Referência + 2",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano3",
+            "name": "vl_meta_fisica_ano3",
             "type": "number",
             "title": "Previsão Física Ano de Referência + 3",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano0",
+            "name": "vl_meta_orcamentaria_ano0",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano1",
+            "name": "vl_meta_orcamentaria_ano1",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 1",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano2",
+            "name": "vl_meta_orcamentaria_ano2",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 2",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano3",
+            "name": "vl_meta_orcamentaria_ano3",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 3",
             "description": ".\n"
@@ -3509,49 +3508,49 @@
             }
           },
           {
-            "name": "vlr_meta_fisica_ano0",
+            "name": "vl_meta_fisica_ano0",
             "type": "number",
             "title": "Previsão Física Ano de Referência",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano1",
+            "name": "vl_meta_fisica_ano1",
             "type": "number",
             "title": "Previsão Física Ano de Referência + 1",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano2",
+            "name": "vl_meta_fisica_ano2",
             "type": "number",
             "title": "Previsão Física Ano de Referência + 2",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_fisica_ano3",
+            "name": "vl_meta_fisica_ano3",
             "type": "number",
             "title": "Previsão Física Ano de Referência + 3",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano0",
+            "name": "vl_meta_orcamentaria_ano0",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano1",
+            "name": "vl_meta_orcamentaria_ano1",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 1",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano2",
+            "name": "vl_meta_orcamentaria_ano2",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 2",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano3",
+            "name": "vl_meta_orcamentaria_ano3",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 3",
             "description": ".\n"
@@ -3840,25 +3839,25 @@
             }
           },
           {
-            "name": "vlr_meta_orcamentaria_ano0",
+            "name": "vl_meta_orcamentaria_ano0",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano1",
+            "name": "vl_meta_orcamentaria_ano1",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 1",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano2",
+            "name": "vl_meta_orcamentaria_ano2",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 2",
             "description": ".\n"
           },
           {
-            "name": "vlr_meta_orcamentaria_ano3",
+            "name": "vl_meta_orcamentaria_ano3",
             "type": "number",
             "title": "Previsão Orçamentária Ano de Referência + 3",
             "description": ".\n"
@@ -3875,5 +3874,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-16T10:40:20"
+  "updated_at": "2026-12-18T13:11:57"
 }
